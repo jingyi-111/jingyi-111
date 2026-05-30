@@ -8,9 +8,9 @@
 
 I work on data-driven growth and analytics, with a focus on understanding user behaviour and how it connects to retention and product decisions.
 
-I like building end-to-end projects that turn raw data into something meaningful — from exploration and modelling to insights that can actually be used to guide decisions.
+I like building end-to-end projects that turn raw data into something meaningful ranging from exploration and modelling to insights that can actually be used to guide decisions.
 
-Most of my work sits around churn, customer lifecycle, and behaviour patterns.
+Most of my work focuses on user growth through understanding behaviour patterns to improve conversion and customer lifecycle outcomes. 
 
 ---
 
