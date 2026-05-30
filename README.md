@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Jing Yi
 
-📊 Data & Growth Analyst | 📈 Customer Behaviour | 🤖 Machine Learning
+📊 Growth Manager | 📈 Customer Behaviour | 🤖 Machine Learning
 
 ---
 
