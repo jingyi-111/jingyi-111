@@ -1,16 +1,63 @@
-## Hi there 👋
+# 👋 Hi, I'm Jing Yi
 
-<!--
-**jingyi-111/jingyi-111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Data & Growth Analyst | 📈 Customer Behaviour | 🤖 Machine Learning
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I work on data-driven growth and analytics, with a focus on understanding user behaviour and how it connects to retention and product decisions.
+
+I like building end-to-end projects that turn raw data into something meaningful — from exploration and modelling to insights that can actually be used to guide decisions.
+
+Most of my work sits around churn, customer lifecycle, and behaviour patterns.
+
+---
+
+## 📌 What I Work On
+
+- 📉 Customer churn prediction and retention analysis  
+- 📊 Behavioural and lifecycle insights  
+- 📈 User segmentation and growth analytics  
+- 🤖 Machine learning for decision support  
+
+---
+
+## 🧠 Skills
+
+**Languages & Tools**  
+Python • SQL • Pandas • NumPy  
+
+**Machine Learning**  
+Scikit-learn • Classification models • Feature engineering • Model evaluation  
+
+**Analytics**  
+EDA • Cohort analysis • KPI tracking • Data storytelling  
+
+---
+
+## 📁 Featured Project
+
+### 📉 Ecommerce Customer Churn Prediction  
+An end-to-end machine learning project focused on identifying customers at risk of churn using behavioural and transactional data, and translating findings into retention insights.
+
+👉 [View Project](https://github.com/jingyi-111/portfolio/tree/main/ecommerce-churn-prediction)
+
+---
+
+## 🎯 Focus Areas
+
+- User acquisition and retention analytics  
+- Customer lifecycle understanding  
+- Predictive modelling for business decisions  
+- Experimentation and testing mindset  
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/jingyi111   
+
+---
+
+⭐ Always learning, building, and improving things that matter.
